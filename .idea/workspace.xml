@@ -22,18 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "rasulllme"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rasulllme&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/nurs834/my-first-blog.git",
-    "accountId": "d0be99c8-df29-4e26-80b9-18cc5e90d444"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/nurs834/my-first-blog.git&quot;,
+    &quot;accountId&quot;: &quot;d0be99c8-df29-4e26-80b9-18cc5e90d444&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -42,26 +42,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.hello.executor": "Run",
-    "Python.Пр.03.executor": "Run",
-    "Python.Пр.04.ру.executor": "Run",
-    "Python.Пр.05.executor": "Run",
-    "Python.Пр.06.ру.executor": "Run",
-    "Python.Пр.07.executor": "Run",
-    "Python.Пр.08.executor": "Run",
-    "Python.Пр.09.executor": "Run",
-    "Python.Пр.10.executor": "Run",
-    "Python.Пр.11.executor": "Run",
-    "Python.Пр.12.executor": "Run",
-    "Python.Пр.13.executor": "Run",
-    "Python.Пр.14.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/32ВТ_Илдусов"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.hello.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.03.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.04.ру.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.05.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.06.ру.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.07.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.08.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.09.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.10.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.11.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.12.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.13.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Пр.14.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/32ВТ_Илдусов&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\32ВТ_Илдусов" />
